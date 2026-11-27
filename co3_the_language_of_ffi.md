@@ -63,7 +63,7 @@ typedef struct CWideRefMut_UnsafeCell_Utf8Str_false {
 } CWideRefMut_UnsafeCell_Utf8Str_false;
 ```
 
-As you can see, through a convention of type names and aliases, a C header file tries to capture the **full semantics of any Rust type** barring the lifetime relationships. Notice that `CWideRefMut<Utf8Str, EXCLUSIVE = true>` and `CWideRefMut<UnsafeCell<Utf8Str>, EXCLUSIVE = false>` are still Rust types, but now with a **recursively stable representation**.
+As you can see, through a convention of type names and aliases, a C header file tries to capture the **full semantics of any Rust type**. Notice that `CWideRefMut<Utf8Str, EXCLUSIVE = true>` and `CWideRefMut<UnsafeCell<Utf8Str>, EXCLUSIVE = false>` are still Rust types, but now with a **recursively stable representation**.
 
 ### 3. Linking-Agnostic Library Use
 
